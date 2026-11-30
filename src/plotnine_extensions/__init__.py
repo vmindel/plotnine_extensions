@@ -20,6 +20,7 @@ from .newscale import (
 )
 from .logo import LOGO_PALETTES, geom_logo, logo_data
 from .pairs import ggpairs
+from .pie import geom_pie, ggpie, stat_pie, stat_pie_label
 from .raster import RasterGroup, rasterise, rasterize
 from .repel import geom_label_repel, geom_text_repel
 from .signif import format_p, geom_bracket, p_adjust, stat_compare_means
@@ -59,6 +60,10 @@ __all__ = [
     "cor_pmat",
     "ggcorrplot",
     "ggpairs",
+    "geom_pie",
+    "ggpie",
+    "stat_pie",
+    "stat_pie_label",
     "geom_curve",
     "geom_hex",
     "hex_bins",

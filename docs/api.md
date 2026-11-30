@@ -60,6 +60,16 @@
 
 ::: plotnine_extensions.ggpairs
 
+## Pie charts
+
+::: plotnine_extensions.ggpie
+
+::: plotnine_extensions.geom_pie
+
+::: plotnine_extensions.stat_pie
+
+::: plotnine_extensions.stat_pie_label
+
 ## Several scales per aesthetic
 
 ::: plotnine_extensions.new_scale

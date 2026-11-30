@@ -21,6 +21,7 @@ pip install git+https://github.com/vmindel/plotnine_extensions
 | `theme_pubr`, `theme_cowplot`, `theme_minimal_hgrid`, ... | ggpubr, cowplot | Publication themes, plus `rremove`, `rotate_x_text`, `background_grid` and other helpers |
 | `ggcorrplot`, `cor_pmat` | ggcorrplot | Correlation matrix heatmaps: triangles, clustering, p-value marks |
 | `ggpairs` | GGally | Scatterplot matrices: pairs, densities, per-group correlations |
+| `ggpie`, `geom_pie` | ggpubr | Pie and donut charts, one per facet |
 | `new_scale_fill`, `new_scale_color`, `new_scale` | ggnewscale | Several scales, and legends, for one aesthetic |
 
 ## `rasterise`: per-layer rasterisation

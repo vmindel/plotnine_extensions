@@ -43,6 +43,7 @@ SIZES = {
     "pairs_custom": (6.5, 6),
     "newscale_heatmap": (5, 4.5),
     "newscale_color": (5.5, 4),
+    "pie": (6, 3.2),
     # a composition: its size comes from figure_size inside the example
     "themes_gallery": (13, 6),
 }
