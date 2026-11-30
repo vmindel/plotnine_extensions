@@ -22,6 +22,7 @@ pip install git+https://github.com/vmindel/plotnine_extensions
 | `ggcorrplot`, `cor_pmat` | ggcorrplot | Correlation matrix heatmaps: triangles, clustering, p-value marks |
 | `ggpairs` | GGally | Scatterplot matrices: pairs, densities, per-group correlations |
 | `ggpie`, `geom_pie` | ggpubr | Pie and donut charts, one per facet |
+| `geom_scatterpie` | scatterpie | Pies at x/y positions: spatial spots, UMAP clusters, per-TF scatters |
 | `new_scale_fill`, `new_scale_color`, `new_scale` | ggnewscale | Several scales, and legends, for one aesthetic |
 
 ## `rasterise`: per-layer rasterisation

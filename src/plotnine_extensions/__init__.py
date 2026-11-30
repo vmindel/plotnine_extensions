@@ -22,6 +22,7 @@ from .logo import LOGO_PALETTES, geom_logo, logo_data
 from .pairs import ggpairs
 from .pie import geom_pie, ggpie, stat_pie, stat_pie_label
 from .raster import RasterGroup, rasterise, rasterize
+from .scatterpie import geom_scatterpie, geom_scatterpie_legend
 from .repel import geom_label_repel, geom_text_repel
 from .signif import format_p, geom_bracket, p_adjust, stat_compare_means
 from .themes import (
@@ -64,6 +65,8 @@ __all__ = [
     "ggpie",
     "stat_pie",
     "stat_pie_label",
+    "geom_scatterpie",
+    "geom_scatterpie_legend",
     "geom_curve",
     "geom_hex",
     "hex_bins",

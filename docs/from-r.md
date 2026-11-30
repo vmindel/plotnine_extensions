@@ -26,6 +26,8 @@
 | `GGally::ggpairs(df, columns = 1:4, aes(colour = g))` | `ggpairs(df, columns=[...], color="g")`; numeric columns only, `labels=` for `columnLabels` |
 | `ggpubr::ggpie(df, "n", fill = "type", label = "type")` | `ggpie(df, "type", y="n", label="type")`; also `inner=` for a donut |
 | `geom_bar(width = 1) + coord_polar("y")` | `geom_pie()` + `coord_fixed()` |
+| `scatterpie::geom_scatterpie(aes(x, y), data, cols = c(...))` | `geom_scatterpie(cols=[...], unit="data")`; long data with `aes(fill=, amount=)` also works |
+| `scatterpie::geom_scatterpie_legend(radius, x, y)` | `geom_scatterpie_legend(radius, x, y)`; `labels=` for `labeller` |
 | `ggnewscale::new_scale_fill()`, `new_scale_colour()`, `new_scale("size")` | same names; also `new_scale_color()` |
 
 ## ggrepel arguments
