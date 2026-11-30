@@ -44,6 +44,9 @@ SIZES = {
     "newscale_heatmap": (5, 4.5),
     "newscale_color": (5.5, 4),
     "pie": (6, 3.2),
+    "scatterpie_spatial": (6, 4.3),
+    "scatterpie_umap": (6, 4.8),
+    "scatterpie_tf": (6, 4),
     # a composition: its size comes from figure_size inside the example
     "themes_gallery": (13, 6),
 }

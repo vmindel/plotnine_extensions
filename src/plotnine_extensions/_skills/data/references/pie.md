@@ -32,3 +32,31 @@ Building it yourself:
 - Computed variables: `count`, `prop`, `percent` (string).
 - The pie sits at the origin with radius 1; pies at data coordinates
   (scatterpie) are not supported.
+
+## Pies at (x, y): geom_scatterpie (R's scatterpie)
+
+```python
+# wide: one row per pie, one column per slice
+pnx.geom_scatterpie(cols=["A", "B", "C"], legend_name="cell_type",
+                    unit="data")
+# long: one row per slice
+pnx.geom_scatterpie(aes(fill="cls", amount="n", pie="id", r="r"),
+                    unit="pt", r=10, start=0, clockwise=True)
+pnx.geom_scatterpie_legend([0.5, 1], x=10, y=0, labels=None, unit="data")
+```
+
+- `unit="pt"` (default, r=8): radius in points; round on any axes
+  including log scales, no `coord_fixed` needed. Use on ordinary scatter
+  plots.
+- `unit="data"`: radius in x-axis units (spot size, grid cell); needs
+  `coord_fixed()` or pies become ellipses. Axes expand to fit pies.
+  Default r = 0.45 x smallest distance between centres.
+- Long data: rows at the same (x, y) are one pie unless `pie` is mapped.
+  `amount` omitted counts rows; repeated pie+slice rows are summed.
+- Slice order: `fill` levels; make it a pandas Categorical to control it.
+- Area proportional to a count: map `r` to `k * np.sqrt(n)` and label
+  the key with `labels=lambda r: f"{(r / k) ** 2:.0f}"`.
+- `pnx.geom_scatterpie_legend` takes radii in the same `unit` as the
+  pies; (x, y) is the bottom of the nested circles, in data coordinates.
+- Overlapping pies are not repelled; pt-unit pies at the panel edge are
+  clipped (widen scale `expand`).

@@ -70,6 +70,10 @@
 
 ::: plotnine_extensions.stat_pie_label
 
+::: plotnine_extensions.geom_scatterpie
+
+::: plotnine_extensions.geom_scatterpie_legend
+
 ## Several scales per aesthetic
 
 ::: plotnine_extensions.new_scale
