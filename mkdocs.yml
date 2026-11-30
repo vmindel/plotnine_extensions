@@ -37,6 +37,7 @@ nav:
       - Themes: themes.md
       - Correlation matrices: corr.md
       - Scatterplot matrices: pairs.md
+      - Pie charts: pie.md
       - Several scales per aesthetic: newscale.md
       - Coming from R: from-r.md
   - Claude Code skill: claude-skill.md

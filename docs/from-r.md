@@ -24,6 +24,8 @@
 | `ggcorrplot::ggcorrplot(corr, hc.order = TRUE, p.mat = p)` | `ggcorrplot(corr, hc_order=True, p_mat=p)`; `lab_size` in points |
 | `ggcorrplot::cor_pmat(df)` | `cor_pmat(df)`, optionally `adjust="holm"` |
 | `GGally::ggpairs(df, columns = 1:4, aes(colour = g))` | `ggpairs(df, columns=[...], color="g")`; numeric columns only, `labels=` for `columnLabels` |
+| `ggpubr::ggpie(df, "n", fill = "type", label = "type")` | `ggpie(df, "type", y="n", label="type")`; also `inner=` for a donut |
+| `geom_bar(width = 1) + coord_polar("y")` | `geom_pie()` + `coord_fixed()` |
 | `ggnewscale::new_scale_fill()`, `new_scale_colour()`, `new_scale("size")` | same names; also `new_scale_color()` |
 
 ## ggrepel arguments
